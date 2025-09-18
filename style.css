@@ -1,0 +1,155 @@
+/* General Body & Typography */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  padding-top: 70px; /* Offset for fixed navbar */
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #343a40 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #f8f9fa !important;
+}
+
+.nav-link:hover {
+  color: #007bff !important;
+}
+
+/* Page Sections */
+.page-content {
+  padding-bottom: 40px;
+}
+
+.container-page {
+  background-color: #f0f0f0;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+h1.page-title {
+  border-bottom: 2px solid #0055ff;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  color: #46e3fb;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: #0056b3;
+}
+
+/* Home Section Jumbotron */
+.jumbotron-home {
+background: linear-gradient(to right,rgba(6, 247, 106, 0.7),rgba(21, 183, 88, 0.7));
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.jumbotron-home h1 {
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+}
+.jumbotron-home .lead {
+  font-size: 1.5rem;
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-title {
+  color: #0056b3;
+}
+
+/* About Section */
+.profile-img-card {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  border: 4px solid #007bff;
+}
+
+/* Profile Section - Skills */
+.skill {
+  margin-bottom: 15px;
+}
+.skill-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+.progress {
+  height: 25px;
+  border-radius: 5px;
+  background-color: #e9ecef;
+}
+.progress-bar {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  line-height: 25px;
+  text-align: center;
+  border-radius: 5px;
+  width: 0; /* Initial width for animation */
+  transition: width 1.5s ease-in-out;
+}
+
+/* Download Button */
+.btn-download {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: white;
+  transition: background-color 0.2s;
+}
+.btn-download:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+  color: white;
+}
+
+/* Form validation styling */
+.form-control.is-invalid {
+  border-color: #dc3545;
+}
+.form-control.is-valid {
+  border-color: #28a745;
+}
+.invalid-feedback {
+  display: none;
+  color: #dc3545;
+  font-size: 0.875em;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #343a40;
+  color: #f8f9fa;
+  margin-top: auto;
+}
